@@ -1,3 +1,12 @@
+# Inputs we need from user
+# Total rent
+# Total food ordered from snacking
+# Electricity units spend
+# Charge per unit
+# Persons living in hostel/flat
+
+
+
 rent = int(input("Enter your hostel/flat rent = "))
 food = int(input("Enter your amount of food ordered = "))
 electricity_spend = int(input("Enter the total of electricity spend = "))
